@@ -97,7 +97,7 @@ Become a stronger full-stack developer by shipping real projects.
 </p>
 
 <!-- STREAK:START -->
-<p align="center"><sub>🔥 2 day current streak · 30 active days · 240 contributions this year</sub></p>
+<p align="center"><sub>🔥 0 day current streak · 30 active days · 240 contributions this year</sub></p>
 <!-- STREAK:END -->
 
 <p align="center">
