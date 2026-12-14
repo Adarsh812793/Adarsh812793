@@ -77,7 +77,7 @@ Become a stronger full-stack developer by shipping real projects.
 <td width="25%" valign="top">
 <a href="https://github.com/Adarsh812793/AmazonProject"><b>AmazonProject</b></a><br>
 <sub>DEV work small project :&gt;</sub><br><br>
-<code>Python</code> ★ 0
+<code>Jupyter Notebook</code> ★ 0
 </td>
 <td width="25%" valign="top">
 <a href="https://github.com/Adarsh812793/TradeOS"><b>TradeOS</b></a><br>
@@ -97,7 +97,7 @@ Become a stronger full-stack developer by shipping real projects.
 </p>
 
 <!-- STREAK:START -->
-<p align="center"><sub>🔥 0 day current streak · 30 active days · 240 contributions this year</sub></p>
+<p align="center"><sub>🔥 2 day current streak · 32 active days · 253 contributions this year</sub></p>
 <!-- STREAK:END -->
 
 <p align="center">
